@@ -41,12 +41,7 @@ The PVC Co-Curricular Repository simplifies the process of accessing, downloadin
 └── README.md
 
 
-## 🧑‍💻 Author
 
-**Shivansh Tiwari**  
-📧 shivanshtiwari98958@gmail.com  
-📍 Chandigarh University | Mohali, Punjab  
-🔗 [LinkedIn Profile](https://www.linkedin.com/in/shivanshhtiwari/)
 
 ## 🤝 Contributions
 
